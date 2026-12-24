@@ -1,0 +1,163 @@
+.footer {
+  --footer-ink: #172343;
+  --footer-paper: #fdf7f3;
+  --footer-muted: #c3ccdc;
+  --footer-line: rgb(255 255 255 / 17%);
+  background: var(--footer-ink);
+  color: #fff;
+}
+
+.footer * { box-sizing: border-box; }
+.footer a { color: inherit; }
+.footerMain {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(220px, .7fr) minmax(340px, .95fr);
+  gap: clamp(36px, 5vw, 78px);
+  width: min(100% - 64px, 1320px);
+  margin: 0 auto;
+  padding: 72px 0 64px;
+}
+
+.campusColumn h2,
+.linkColumn h2,
+.contactColumn h2 {
+  margin: 0 0 22px;
+  font: 500 clamp(24px, 2.4vw, 32px)/1.12 Georgia, "Times New Roman", serif;
+  letter-spacing: -.025em;
+}
+.eyebrow {
+  margin: 0 0 9px;
+  color: #ffd052;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.campusList { display: grid; gap: 23px; }
+.campus {
+  margin: 0;
+  padding-left: 16px;
+  border-left: 2px solid #ffa947;
+  font-style: normal;
+}
+.campus h3 { margin: 0 0 8px; font-size: 15px; font-weight: 700; line-height: 1.4; }
+.campus p { margin: 0; color: var(--footer-muted); font-size: 12px; line-height: 1.65; }
+.campus .phoneList { margin-top: 5px; }
+.phoneList strong { color: #fff; }
+.campus a { text-decoration: none; }
+.campus a:hover { color: #ffd052; text-decoration: underline; text-underline-offset: 3px; }
+
+.linkColumn { display: flex; flex-direction: column; align-items: flex-start; gap: 33px; }
+.schoolLinks { display: flex; flex-direction: column; align-items: flex-start; gap: 13px; }
+.schoolLinks h2,
+.careers h2,
+.community h2 { margin-bottom: 4px; font: 700 16px/1.3 Arial, Helvetica, sans-serif; }
+.schoolLinks a,
+.careers p { color: var(--footer-muted); font-size: 13px; text-decoration: none; }
+.schoolLinks a:hover { color: #ffd052; }
+.careers p { margin: 0 0 17px; }
+.careerButton {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 9px;
+  background: #ffa947;
+  color: var(--footer-ink) !important;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: background 180ms ease, transform 180ms ease;
+}
+.careerButton:hover { transform: translateY(-2px); background: #ffd052; }
+.socialLinks { display: flex; gap: 10px; }
+.socialLinks a {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid var(--footer-line);
+  border-radius: 50%;
+  background: rgb(255 255 255 / 7%);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 180ms ease, color 180ms ease;
+}
+.socialLinks a:hover { background: #ffd052; color: var(--footer-ink); }
+
+.contactColumn { padding: 28px; border: 1px solid var(--footer-line); border-radius: 22px; background: rgb(255 255 255 / 5%); }
+.contactColumn h2 { margin-bottom: 21px; }
+.contactForm { display: flex; flex-direction: column; gap: 12px; }
+.nameFields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.contactForm label { min-width: 0; }
+.contactForm input,
+.contactForm textarea {
+  width: 100%;
+  border: 1px solid rgb(255 255 255 / 62%);
+  border-radius: 9px;
+  outline: none;
+  background: rgb(255 255 255 / 6%);
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  transition: border-color 180ms ease, background 180ms ease;
+}
+.contactForm input { min-height: 48px; padding: 0 14px; }
+.contactForm textarea { min-height: 112px; padding: 13px 14px; resize: vertical; }
+.contactForm input::placeholder,
+.contactForm textarea::placeholder { color: #d7ddec; opacity: 1; }
+.contactForm input:focus,
+.contactForm textarea:focus { border-color: #ffd052; background: rgb(255 255 255 / 10%); }
+.submitButton {
+  min-width: 112px;
+  min-height: 44px;
+  align-self: flex-start;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: #ffa947;
+  color: var(--footer-ink);
+  font-size: 13px;
+  font-weight: 750;
+}
+.submitButton:disabled { cursor: not-allowed; opacity: .8; }
+.formNote { margin: -4px 0 0; color: var(--footer-muted); font-size: 11px; line-height: 1.5; }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
+
+.footerBottom {
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 18px max(32px, calc((100% - 1320px) / 2));
+  border-top: 1px solid var(--footer-line);
+  color: var(--footer-muted);
+  font-size: 11px;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; color: #fff !important; font-size: 13px; font-weight: 700; text-decoration: none; }
+.brandMark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 11px; background: #ffd052; color: var(--footer-ink); font: 700 20px/1 Georgia, "Times New Roman", serif; }
+.footerBottom p { margin: 0; text-align: center; }
+.footerBottom>a { color: #ffd052; text-decoration: none; }
+.footerBottom>a:last-child:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 1000px) {
+  .footerMain { grid-template-columns: minmax(0, 1fr) minmax(220px, .7fr); gap: 44px; }
+  .contactColumn { grid-column: 1 / -1; }
+}
+
+@media (max-width: 640px) {
+  .footerMain { grid-template-columns: 1fr; gap: 38px; width: min(100% - 40px, 500px); padding: 52px 0 42px; }
+  .linkColumn { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 18px; }
+  .schoolLinks { grid-column: 1 / -1; }
+  .contactColumn { grid-column: auto; padding: 23px 18px; }
+  .nameFields { grid-template-columns: 1fr; }
+  .footerBottom { min-height: 0; flex-direction: column; gap: 12px; padding: 20px; text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .careerButton, .socialLinks a, .contactForm input, .contactForm textarea { transition: none; }
+}

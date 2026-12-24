@@ -1,0 +1,193 @@
+.about {
+  --cream: #fdf7f3;
+  --paper: #fff;
+  --ink: #172343;
+  --muted: #59647a;
+  --line: #eadfd6;
+  --orange: #ffa947;
+  --yellow: #ffd052;
+  --green: #00b957;
+  color: var(--ink);
+  background: var(--cream);
+  font-size: 16px;
+  line-height: 1.65;
+}
+.about * { box-sizing: border-box; }
+.about h1, .about h2, .about h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+.about a { color: inherit; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; width: fit-content; margin: 0 0 20px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font-size: 13px; font-weight: 650; line-height: 1.3; }
+.sparkle { color: var(--orange); font-size: 15px; }
+.hero { display: grid; grid-template-columns: 57.4% 42.6%; min-height: 478px; border-bottom: 1px solid var(--line); }
+.heroCopy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 54px clamp(32px, 5vw, 82px); }
+.heroCopy .eyebrow { margin-bottom: 22px; }
+.hero h1 { margin: 0 0 23px; font-size: clamp(52px, 5.3vw, 70px); line-height: .99; letter-spacing: -.045em; }
+.heroCopy>p:last-child { max-width: 600px; margin: 0; color: var(--muted); font-size: 18px; font-weight: 500; line-height: 1.6; }
+.heroImage { position: relative; min-height: 420px; background: #d7c6a9 url("https://www.gurukulschool.net/logos/about-2.png") center 48% / cover no-repeat; }
+.heroStar { position: absolute; bottom: 18px; left: 26px; color: var(--yellow); font: 72px/1 Georgia,serif; text-shadow: 0 1px 3px #55390f; }
+.headSection { padding: 80px 24px 84px; border-bottom: 1px solid var(--orange); }
+.headGrid { display: grid; grid-template-columns: minmax(280px, 420px) minmax(0, 650px); align-items: center; justify-content: center; gap: clamp(42px, 5vw, 82px); max-width: 1180px; margin: 0 auto; }
+.headPortrait { width: 100%; aspect-ratio: .79; border: 7px solid #fff; border-radius: 36px; background: #c9b9a2 url("https://www.gurukulschool.net/logos/satish.png") center / cover no-repeat; transform: rotate(-2deg); }
+.headCopy .eyebrow { margin-bottom: 16px; }
+.headCopy h2 { margin: 0 0 23px; font-size: clamp(34px, 3.1vw, 47px); letter-spacing: -.035em; line-height: 1.05; }
+.headCopy>p { max-width: 670px; margin: 0 0 18px; color: var(--muted); font-size: 16px; line-height: 1.72; }
+.headCopy>p.lead { color: var(--ink); font-size: 18px; font-weight: 500; line-height: 1.62; }
+.signature { margin-top: 24px; font: italic 27px/1.2 Georgia,serif; }
+.signature span { display: block; margin-top: 3px; color: var(--muted); font: 14px/1.4 Arial,sans-serif; }
+.statement { display: grid; min-height: 340px; place-items: center; margin-top: 42px; padding: 58px 24px; background: var(--orange); }
+.statement p { max-width: 920px; margin: 0; color: #623400; font: 500 clamp(31px, 3.2vw, 43px)/1.16 Georgia,"Times New Roman",serif; letter-spacing: -.02em; text-align: center; }
+.sectionHeading { display: flex; flex-direction: column; align-items: center; margin: 0 auto 34px; text-align: center; }
+.sectionHeading .eyebrow { margin-bottom: 10px; font-size: 11px; }
+.sectionHeading h2 { margin: 0 0 10px; font-size: clamp(34px, 3vw, 44px); letter-spacing: -.035em; line-height: 1.1; }
+.sectionHeading>p:last-child { max-width: 490px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.campusesSection { padding: 78px 0 84px; background: #fff; }
+.campusesSection .sectionHeading { margin-bottom: 38px; padding-inline: 24px; }
+.campusesSection .sectionHeading .eyebrow { margin-bottom: 12px; }
+.campusesSection .sectionHeading>p:last-child { max-width: 550px; font-size: 16px; }
+.campusGrid { display: grid; gap: 0; width: 100%; margin: 0 auto; }
+.campusCard { display: grid; grid-template-columns: minmax(0, 7fr) minmax(280px, 3fr); min-height: 390px; overflow: hidden; background: #fdf7f3; color: var(--ink); }
+.campusCard:nth-child(even) { grid-template-columns: minmax(280px, 3fr) minmax(0, 7fr); }
+.campusCard:nth-child(even) .campusImage { grid-column: 2; grid-row: 1; }
+.campusCard:nth-child(even) .campusCopy { grid-column: 1; grid-row: 1; }
+.campusImage { position: relative; min-height: 390px; overflow: hidden; }
+.campusPhoto { position: absolute; background-position: center; background-size: cover; inset: 0; transition: transform 500ms ease; }
+.campusCard:hover .campusPhoto { transform: scale(1.055); }
+.campusCopy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 34px clamp(24px, 4vw, 64px); }
+.campusLabel { display: inline-block; margin-bottom: 11px; color: #ba6913; font-size: 10px; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+.campusCopy h3 { margin: 0 0 10px; font-size: clamp(28px, 3vw, 42px); letter-spacing: -.035em; line-height: 1.08; }
+.campusLocation { margin: 0 0 17px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.campusDetails { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.campusDetails span { padding: 6px 10px; border: 1px solid #eadfd6; border-radius: 999px; background: #fff; color: #46516a; font-size: 11px; font-weight: 650; line-height: 1.3; }
+.campusButton { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 12px; padding: 10px 17px; border: 0; border-radius: 999px; background: var(--yellow); color: var(--ink); cursor: pointer; font: 700 13px/1 Arial,sans-serif; transition: background 180ms ease, transform 180ms ease; }
+.campusButton:hover { transform: translateY(-2px); background: #ffe18a; }
+.campusButton:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.timeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: min(100%, 845px); margin: 0 auto; border: 1px solid var(--line); }
+.milestone { min-height: 160px; padding: 18px 20px; }
+.milestone + .milestone { border-left: 1px solid var(--line); }
+.year { margin: 0 0 4px; color: var(--orange); font: 700 38px/1.1 Arial,sans-serif; letter-spacing: .06em; }
+.milestone h3 { margin: 5px 0 7px; font-size: 18px; line-height: 1.2; }
+.milestone>p:last-child { margin: 0; color: #7d8290; font-size: 11px; line-height: 1.45; }
+.valuesSection { padding: 82px 24px 104px; background: #fff; }
+.valuesSection .sectionHeading { margin-bottom: 40px; }
+.valuesSection .sectionHeading h2 { font-size: clamp(38px, 3.5vw, 47px); }
+.valuesSection .sectionHeading>p:last-child { max-width: 700px; margin-top: 8px; font-size: 16px; }
+.valuesGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; width: min(100%, 1240px); margin: 0 auto; }
+.valueCard { position: relative; min-height: 310px; padding: 36px 32px; border-radius: 28px; transition: transform 220ms ease, box-shadow 220ms ease; }
+.valueCard:hover { z-index: 1; transform: scale(1.025); box-shadow: 0 16px 34px rgb(23 35 67 / 15%); }
+.valueCard h3 { margin: 13px 0 15px; font-size: 25px; font-weight: 600; line-height: 1.2; }
+.valueCard p { margin: 0; color: #38445a; font-size: 16px; line-height: 1.65; }
+.valueIcon { display: block; height: 52px; font: 46px/1 Georgia,serif; }
+.peach { background: #ffd3a0; }
+.blue { background: #cfe2ff; }
+.yellow { background: #ffd052; }
+.purposeSection { padding: 84px 24px 100px; }
+.purposeSection .sectionHeading { margin-bottom: 44px; }
+.purposeSection .sectionHeading>p:last-child { max-width: 700px; margin-top: 8px; font-size: 17px; }
+.purposeGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; width: min(100%, 1240px); margin: 0 auto; perspective: 1200px; }
+.purposeCard { display: flex; min-height: 390px; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 46px clamp(28px, 4vw, 58px); border: 1px solid transparent; border-radius: 30px; text-align: center; transform: perspective(1200px) rotateX(0) rotateY(0) translateY(0); transition: transform 320ms ease, box-shadow 320ms ease; }
+.purposeCard:first-child, .purposeCard:last-child { border-color: #e7bd47; background: #ffd052; }
+.purposeCard:first-child:hover { transform: perspective(1200px) rotateX(2deg) rotateY(-2deg) translateY(-8px); box-shadow: 0 24px 48px rgb(23 35 67 / 13%); }
+.purposeCard:last-child:hover { transform: perspective(1200px) rotateX(2deg) rotateY(2deg) translateY(-8px); box-shadow: 0 24px 48px rgb(23 35 67 / 13%); }
+.purposeIcon { display: grid; width: 104px; height: 104px; flex: 0 0 auto; place-items: center; border-radius: 50%; background: #fff; box-shadow: 0 10px 24px rgb(23 35 67 / 9%); font-size: 58px; line-height: 1; }
+.purposeCopy { max-width: 480px; }
+.purposeCopy h3 { margin: 0 0 15px; font-size: clamp(30px, 3vw, 40px); letter-spacing: -.03em; }
+.purposeCopy p { margin: 0; color: #46516a; font-size: clamp(16px, 1.35vw, 19px); line-height: 1.75; }
+.visitSection { position: relative; min-height: 310px; padding: 0 24px 80px; background: linear-gradient(to bottom, var(--cream) 0 40%, var(--green) 40% 100%); }
+.visitCard { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 32px; width: min(100%, 958px); min-height: 264px; margin: 0 auto; padding: 42px 52px; border-radius: 28px; background: var(--yellow); }
+.visitCard>div:first-child { max-width: 620px; }
+.visitEyebrow { margin: 0 0 10px; color: #694100; font-size: 13px; font-weight: 700; }
+.visitCard h2 { margin: 0 0 14px; font-size: clamp(32px, 3vw, 41px); line-height: 1.05; letter-spacing: -.03em; }
+.visitCard>div>p:last-child { max-width: 590px; margin: 0; color: #725d31; font-size: 14px; line-height: 1.6; }
+.visitActions { display: flex; flex-shrink: 0; flex-direction: column; gap: 10px; }
+.visitActions a { display: flex; min-width: 150px; min-height: 43px; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; border-radius: 99px; background: var(--ink); color: #fff; font-size: 12px; font-weight: 700; text-decoration: none; }
+.visitActions a + a { background: #fff; color: var(--ink); }
+.visitActions a:hover { transform: translateY(-2px); }
+.visitStar { position: absolute; top: -30px; right: 34px; color: #ff6869; font: 60px/1 Georgia,serif; }
+.awards { overflow: hidden; border-block: 1px solid var(--line); background: #fbf0e5; }
+.awardsTrack { display: flex; width: max-content; animation: awardsMarquee 34s linear infinite; }
+.awardsGroup { display: flex; align-items: center; gap: 38px; padding: 14px 19px; }
+.awardsGroup span { flex: 0 0 auto; color: #697083; font-size: 13px; font-weight: 650; white-space: nowrap; }
+.awardsGroup span::first-letter { color: var(--orange); }
+@keyframes awardsMarquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .awardsTrack { animation: none; }
+  .valueCard { transition: none; }
+  .valueCard:hover { transform: none; }
+  .purposeCard { transition: none; }
+  .purposeCard:hover { transform: none; }
+}
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr 1fr; min-height: 420px; }
+  .heroCopy { padding-inline: 32px; }
+  .hero h1 { font-size: clamp(43px, 6vw, 58px); }
+  .headGrid { grid-template-columns: minmax(230px, .75fr) 1.25fr; gap: 36px; }
+  .headCopy h2 { font-size: 36px; }
+  .valuesGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .valueCard { min-height: 290px; }
+  .campusCard, .campusCard:nth-child(even) { grid-template-columns: minmax(0, 7fr) minmax(240px, 3fr); min-height: 340px; }
+  .campusCard:nth-child(even) .campusImage { grid-column: 2; }
+  .campusCard:nth-child(even) .campusCopy { grid-column: 1; }
+  .campusImage { min-height: 340px; }
+  .campusCopy { padding: 25px; }
+  .campusCopy h3 { font-size: 30px; }
+  .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .milestone:nth-child(3) { border-left: 0; border-top: 1px solid var(--line); }
+  .milestone:nth-child(4) { border-top: 1px solid var(--line); }
+  .purposeGrid { gap: 18px; }
+  .purposeCard { min-height: 360px; padding: 36px 26px; }
+  .purposeIcon { width: 90px; height: 90px; font-size: 50px; }
+}
+@media (max-width: 640px) {
+  .about { font-size: 15px; }
+  .hero { display: flex; flex-direction: column; }
+  .heroCopy { min-height: 350px; padding: 42px 24px; }
+  .hero h1 { font-size: clamp(45px, 12vw, 60px); }
+  .heroCopy>p:last-child { font-size: 16px; }
+  .heroImage { min-height: 300px; }
+  .headSection { padding: 52px 22px 60px; }
+  .headGrid { grid-template-columns: 1fr; gap: 36px; max-width: 470px; }
+  .headPortrait { width: min(100%, 360px); justify-self: center; aspect-ratio: .9; }
+  .headCopy h2 { font-size: 34px; }
+  .desktopBreak { display: none; }
+  .headCopy>p.lead { font-size: 16px; }
+  .headCopy>p { font-size: 15px; }
+  .statement { min-height: 260px; margin-top: 24px; padding: 44px 24px; }
+  .statement p { font-size: clamp(29px, 8vw, 36px); }
+  .campusesSection { padding: 58px 0 64px; }
+  .campusesSection .sectionHeading { margin-bottom: 28px; }
+  .campusesSection .sectionHeading { padding-inline: 18px; }
+  .campusesSection .sectionHeading h2 { font-size: 35px; }
+  .campusesSection .sectionHeading>p:last-child { font-size: 14px; }
+  .campusGrid { gap: 0; }
+  .campusCard, .campusCard:nth-child(even) { grid-template-columns: 1fr; min-height: 0; margin-inline: 0; }
+  .campusCard .campusImage, .campusCard:nth-child(even) .campusImage { grid-column: 1; grid-row: 1; min-height: 250px; }
+  .campusCard .campusCopy, .campusCard:nth-child(even) .campusCopy { grid-column: 1; grid-row: 2; padding: 24px; }
+  .campusCopy h3 { font-size: 31px; }
+  .campusLocation { min-height: 0; }
+  .campusDetails { margin-bottom: 16px; }
+  .timeline { grid-template-columns: 1fr 1fr; }
+  .milestone { min-height: 160px; padding: 15px 13px; }
+  .milestone:nth-child(3) { border-top: 1px solid var(--line); }
+  .milestone:nth-child(4) { border-top: 1px solid var(--line); }
+  .year { font-size: 30px; }
+  .milestone h3 { font-size: 16px; }
+  .valuesSection { padding: 62px 20px 70px; }
+  .valuesSection .sectionHeading h2 { font-size: clamp(32px, 8vw, 38px); }
+  .valuesSection .sectionHeading>p:last-child { font-size: 15px; }
+  .valuesGrid { grid-template-columns: 1fr; gap: 14px; max-width: 430px; }
+  .valueCard { min-height: 250px; padding: 32px 26px; }
+  .valueCard h3 { font-size: 24px; }
+  .purposeSection { padding: 64px 20px 72px; }
+  .purposeSection .sectionHeading { margin-bottom: 30px; }
+  .purposeSection .sectionHeading>p:last-child { margin-top: 6px; font-size: 15px; }
+  .purposeGrid { grid-template-columns: 1fr; gap: 16px; max-width: 500px; }
+  .purposeCard { min-height: 330px; gap: 18px; padding: 32px 24px; }
+  .purposeIcon { width: 82px; height: 82px; font-size: 46px; }
+  .purposeCopy h3 { margin-bottom: 11px; font-size: 32px; }
+  .purposeCopy p { font-size: 16px; }
+  .visitSection { padding: 0 18px 52px; }
+  .visitCard { min-height: 0; flex-direction: column; align-items: flex-start; gap: 23px; padding: 32px 25px; border-radius: 22px; }
+  .visitCard h2 { font-size: 33px; }
+  .visitActions { flex-direction: row; flex-wrap: wrap; }
+  .visitActions a { min-width: 140px; }
+  .visitStar { top: -24px; right: 20px; font-size: 50px; }
+}

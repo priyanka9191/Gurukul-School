@@ -1,0 +1,47 @@
+.heading {
+  perspective: 700px;
+}
+
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.character {
+  display: inline-block;
+  transform: perspective(500px) rotateX(-88deg) translateY(.18em);
+  transform-origin: 50% 80%;
+  transition: opacity 560ms cubic-bezier(.2, .75, .25, 1), transform 680ms cubic-bezier(.2, .75, .25, 1);
+}
+
+.armed .character {
+  opacity: 0;
+}
+
+.visible .character {
+  opacity: 1;
+  transform: perspective(500px) rotateX(0) translateY(0);
+}
+
+.heroHeading {
+  transform: translateY(24px);
+  transition: opacity 760ms cubic-bezier(.2, .75, .25, 1), transform 760ms cubic-bezier(.2, .75, .25, 1);
+}
+
+.heroHeading.armed {
+  opacity: 0;
+}
+
+.heroHeading.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .character,
+  .heroHeading {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
