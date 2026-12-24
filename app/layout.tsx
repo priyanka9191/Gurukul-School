@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Satchel Hill School",
+  title: "Gurukul School",
   description: "A small school with a big heart, welcoming curious children since 1931.",
 };
 
